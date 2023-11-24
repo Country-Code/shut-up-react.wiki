@@ -6,25 +6,18 @@ example : export const USER_LOGIN_REQUEST = 'USER_LOGIN_REQUEST'
 * example : 
 > ```export const loginReducer = (state, action) => {
 >    export const loginReducer = (state, action) => {
->        based on action type we do something 
+>        Based on action type we do something 
 >    }
+
 ## Add action
 * add a new action to dispatch reducers
 * example: 
-* export const loginAction = (params) => {
-  return {
-      type: 'type'
-based on action type we do something 
-}`
-## Add action
-* add a new action to dispatch reducers
-* example: 
-* export const loginAction = (params) => {
-  return {
-      type: 'type'
-      payload: 'data' 
-  }
-}
+> ``` export const loginAction = (params) => {
+>  return {
+>      type: 'type'
+>      payload: 'data' 
+>  }
+>}
 
 
 ## Add reducer at the store
