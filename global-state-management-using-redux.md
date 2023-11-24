@@ -4,9 +4,11 @@ example : export const USER_LOGIN_REQUEST = 'USER_LOGIN_REQUEST'
 ## Add reducer
 * add a new reducer to update the global state : 
 * example : 
-`export const loginReducer = (state, action) => {`
-`based on action type we do something `
-`}`
+`export const loginReducer = (state, action) => {
+***
+
+based on action type we do something 
+}`
 ## Add action
 * add a new action to dispatch reducers
 * example: 
@@ -23,3 +25,4 @@ add new reducer to the store inside combineReducers
 
 ## source 
 https://medium.com/@usamaijaz912/redux-thunk-real-examples-for-better-understanding-ed66ab732ac6
+***
