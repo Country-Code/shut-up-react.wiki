@@ -16,8 +16,10 @@ based on action type we do something
       payload: 'data' 
   }
 }
+
+
 ## Add reducer at the store
 add new reducer to the store inside combineReducers 
 
-### source 
+## source 
 https://medium.com/@usamaijaz912/redux-thunk-real-examples-for-better-understanding-ed66ab732ac6
